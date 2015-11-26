@@ -8,7 +8,7 @@ Welcome to the Bernstein wiki!
 
 Aplicando lo explicado en clase y teniendo como Guía: [Algoritmo de Bernstein](https://www.youtube.com/watch?v=sOqdRcr4YoE)
 
-### Pasos de algoritmo - explicado en el vídeo.
+### Pasos de algoritmo - Explicados en el vídeo.
 1.	Definir U =   [{ai} , {dfk}]
 2.	Lado  Derecho Simple  para toda las dependencias funcionales 
 A>b,c  <>    a > b & a > c 
