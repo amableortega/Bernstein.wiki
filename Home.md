@@ -8,6 +8,25 @@ Welcome to the Bernstein wiki!
 
 Aplicando lo explicado en clase y teniendo como Guía: [Algoritmo de Bernstein](https://www.youtube.com/watch?v=sOqdRcr4YoE)
 
+### Pasos de algoritmo - explicado en el vídeo.
+1.	Definir U =   [{ai} , {dfk}]
+2.	Lado  Derecho Simple  para toda las dependencias funcionales 
+A>b,c  <>    a > b & a > c 
+
+3.	Encontrar Mínima Cobertura No Redundante. MCNR.
+Aplicar X_Clousure 
+4.	Lado izquierdo mínimo  (Reglas  Armstrong de  descomposición )
+i.e 
+a,x > y       => a  > y      a > x
+a > x
+
+5.	Encontrar llave de U  (Candidatas)
+6.	Reunir FDs con mismo lado izquierdo  (Reglas de Armstrong de Reunión)
+7.	Crear Tablas  con cada FD
+8.	Si ninguna llave de U en tablas agregar una tabla con alguna llave candidata de U  (descomposición )  
+Cuando se calcula en le punto 5 es para poder en e punto 8 , preguntar si en alguna tabla 
+  
+
 
 ### Ventajas y Desventajas
 1. El número de esquema que genera en mínimo 
