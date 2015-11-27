@@ -19,12 +19,26 @@ Para tenemos 3  opciones:
 
 En esta Guía se utilizara la primera opción en donde ya descargado el proyecto debemos : 
 1. Iniciar el IDE Eclipse 
-2.  Ir a la opción
-![Importar proyecto](http://s20.postimg.org/y9kn5t7ot/Eclipse_importar.jpg)
+ 
 
-3.Incluir el   proyecto en nuestro workspace
+2.Ir a la opción de file - Importar
+ 
+![Importar proyecto](http://s20.postimg.org/y9kn5t7ot/Eclipse_importar.jpg)
+ 
+
+3.Ir a General -> Importar 
 
 ![Importar proyecto](http://s20.postimg.org/r7mpjm431/importando_incluyendo_workspace.jpg)
+ 
+4. Luego dar click en el boton Browser...  y buscar la carpeta descomprimida de proyecto 
+
+ 
+![Buscando la carpeta del proyecto](http://s20.postimg.org/bop9mhvsd/2015_11_26_21_11_47_Java_Eclipse.jpg)
+
+
+5. Luego seleccionar el proyecto a importar, le dan clic en el botón Finalizar
+
+
 
 
 
