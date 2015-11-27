@@ -30,13 +30,13 @@ En esta Guía se utilizara la primera opción en donde ya descargado el proyecto
 
 ![Importar proyecto](http://s20.postimg.org/r7mpjm431/importando_incluyendo_workspace.jpg)
  
-4. Luego dar click en el boton Browser...  y buscar la carpeta descomprimida de proyecto 
+4.Luego dar click en el boton Browser...  y buscar la carpeta descomprimida de proyecto 
 
  
 ![Buscando la carpeta del proyecto](http://s20.postimg.org/bop9mhvsd/2015_11_26_21_11_47_Java_Eclipse.jpg)
 
 
-5. Luego seleccionar el proyecto a importar, le dan clic en el botón Finalizar
+5.Luego seleccionar el proyecto a importar, le dan clic en el botón Finalizar
 
 
 
