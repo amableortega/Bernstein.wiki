@@ -8,8 +8,22 @@
 ##El entorno de desarrollo
 ***
 ###Requerimientos
-1. Java 7
-2. Eclipse
+1. Java 7  -  [Pagina oficial - descargar Java](https://www.java.com/es/download/)
+2. Eclipse -  [Pagina oficial - descargar Eclipse](https://eclipse.org/downloads/)
+
+### Instalando la aplicación 
+Para tenemos 3  opciones:
+ 1 Mediante la descarga y descompresión del archivo Zip  [Enlace a Zip ](https://codeload.github.com/amableortega/Bernstein/zip/master)
+ 2  Mediante Subversion atraves de la url de GitHub [Enlace a Subversion ](https://github.com/amableortega/Bernstein)
+3  Clonando el proyecto por medio de HTTPS [Enlace mediante HTTPS](https://github.com/amableortega/Bernstein.git)
+
+En esta Guía se utilizara la primera opción en donde ya descargado el proyecto debemos : 
+1. Iniciar el IDE Eclipse 
+2. Ir a la opción Exportar
+
+
+
+
 
 
  
