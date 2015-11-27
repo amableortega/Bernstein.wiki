@@ -13,15 +13,16 @@
 
 ### Instalando la aplicación 
 Para tenemos 3  opciones:
- 1 Mediante la descarga y descompresión del archivo Zip  [Enlace a Zip ](https://codeload.github.com/amableortega/Bernstein/zip/master)
- 2  Mediante Subversion atraves de la url de GitHub [Enlace a Subversion ](https://github.com/amableortega/Bernstein)
-3  Clonando el proyecto por medio de HTTPS [Enlace mediante HTTPS](https://github.com/amableortega/Bernstein.git)
+1. Mediante la descarga y descompresión del archivo Zip  [Enlace a Zip ](https://codeload.github.com/amableortega/Bernstein/zip/master)
+2. Mediante Subversion atraves de la url de GitHub [Enlace a Subversion ](https://github.com/amableortega/Ber stein)
+3. Clonando el proyecto por medio de HTTPS [Enlace mediante HTTPS](https://github.com/amableortega/Bernstein.git)
 
 En esta Guía se utilizara la primera opción en donde ya descargado el proyecto debemos : 
 1. Iniciar el IDE Eclipse 
-2. Ir a la opción Exportar
-
-
+2.  Ir a la opción
+![Importar proyecto](http://s20.postimg.org/y9kn5t7ot/Eclipse_importar.jpg)
+3.Incluir el   proyecto en nuestro workspace
+![Importar proyecto](http://s20.postimg.org/r7mpjm431/importando_incluyendo_workspace.jpg)
 
 
 
