@@ -43,21 +43,37 @@ En esta Guía se utilizara la primera opción en donde ya descargado el proyecto
 
 6. Para llevar acabo la ejecucion de la aplicacion se debera dar clic en el boton ejecutar de eclipse
 
-7.Luego de esto se mostrar la interfaz grafica desarrollada para el proyecto el cual permite buscar el archivo de dependencias.
 
 **Nota:** El archivo debe contener el formato siguiente para el conjunto de dependencias 
 
-`A>B,C
-C>B
-B>D`
+    7.1. Dicho archivo debe contener los lo atibutos separados por comasm en donde el símbolo de > (mayo que),
+      indica para la primera dependencia que A determina a B y  C 
 
-    7.1. Dicho archivo debe contener los lo atibutos separados por comasm en donde el símbolo de > (mayo que),      indica para la primera dependencia que A determina a B y  C 
     7.2 El Archivo creado debe ser guardado con extensión de archivos (.dep)
 
 
-8.  En el proyecto se ha incluido 
+`A>B,C`
+
+`C>B`
+
+`B>D`
 
 
+
+
+7.  En el proyecto se ha incluido un conjunto de dependencias de ejemplo (fdep.dep) en la carpeta gestión (package).
+
+
+![Archivo de ejemplo](http://s20.postimg.org/xgcmqxr1p/conjunto_de_dependecias.jpg)
+
+
+8. Luego de esto se mostrar la interfaz gráfica desarrollada para el proyecto el cual permite buscar el archivo de dependencias.
+
+9. Ir a a la opción  **Cargar dependencia funcionales *.dep ** del Menú Archivo
+![Abrir Archivo de dependecias](http://s20.postimg.org/m59z2kk6l/2015_11_26_21_30_26_Java_Eclipse.jpg)
+
+
+9. Dar clic en la opción   **Generar 3FN..** del Menú Archivo y colocar el nombre , carpeta donde se guardara el archivo resultante de la ejecución de los pasos del algoritmo de Bernstein 
 
 
 
