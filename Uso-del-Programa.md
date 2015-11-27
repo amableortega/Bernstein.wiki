@@ -64,17 +64,17 @@ En esta Guía se utilizara la primera opción en donde ya descargado el proyecto
 7.  En el proyecto se ha incluido un conjunto de dependencias de ejemplo (fdep.dep) en la carpeta gestión (package).
 
 
-![Archivo de ejemplo]( )
+![Archivo de ejemplo](http://s20.postimg.org/5cjb457hl/conjunto_de_dependecias.jpg)
 
 
-8. Luego de esto se mostrar la interfaz gráfica desarrollada para el proyecto el cual permite buscar el archivo de dependencias.
+8.Luego de esto se mostrar la interfaz gráfica desarrollada para el proyecto el cual permite buscar el archivo de dependencias.
 
-9. Ir a a la opción  **Cargar dependencia funcionales *.dep** del Menú Archivo
-![Abrir Archivo de dependecias](http://s20.postimg.org/m59z2kk6l/2015_11_26_21_30_26_Java_Eclipse.jpg)
+9.Ir a a la opción  **Cargar dependencia funcionales *.dep** del Menú Archivo
+![Abrir Archivo de dependecias](http://s20.postimg.org/kjupar9yl/2015_11_26_21_30_26_Java_Eclipse.jpg)
 
 
-9. Dar clic en la opción   **Generar 3FN..** del Menú Archivo y colocar el nombre , carpeta donde se guardara el archivo resultante de la ejecución de los pasos del algoritmo de Bernstein 
+10.Dar clic en la opción   **Generar 3FN..** del Menú Archivo y colocar el nombre , carpeta donde se guardara el archivo resultante de la ejecución de los pasos del algoritmo de Bernstein 
 
-![Generando 3FN](http://s20.postimg.org/vec5cot2l/generar_3_FN.jpg)
+![Generando 3FN](http://s20.postimg.org/wkg5bhhd9/generar_3_FN1.jpg)
 
  
