@@ -41,7 +41,7 @@ En esta Guía se utilizara la primera opción en donde ya descargado el proyecto
 5.Luego seleccionar el proyecto a importar, le dan clic en el botón Finalizar
 
 
-6. Para llevar acabo la ejecucion de la aplicacion se debera dar clic en el boton ejecutar de eclipse
+6.Para llevar acabo la ejecucion de la aplicacion se debera dar clic en el boton ejecutar de eclipse
 
 
 **Nota:** El archivo debe contener el formato siguiente para el conjunto de dependencias 
@@ -69,12 +69,12 @@ En esta Guía se utilizara la primera opción en donde ya descargado el proyecto
 
 8. Luego de esto se mostrar la interfaz gráfica desarrollada para el proyecto el cual permite buscar el archivo de dependencias.
 
-9. Ir a a la opción  **Cargar dependencia funcionales *.dep ** del Menú Archivo
+9. Ir a a la opción  **Cargar dependencia funcionales *.dep** del Menú Archivo
 ![Abrir Archivo de dependecias](http://s20.postimg.org/m59z2kk6l/2015_11_26_21_30_26_Java_Eclipse.jpg)
 
 
 9. Dar clic en la opción   **Generar 3FN..** del Menú Archivo y colocar el nombre , carpeta donde se guardara el archivo resultante de la ejecución de los pasos del algoritmo de Bernstein 
 
-
+![Generando 3FN](http://s20.postimg.org/vec5cot2l/generar_3_FN.jpg)
 
  
