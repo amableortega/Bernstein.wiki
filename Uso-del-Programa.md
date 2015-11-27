@@ -14,7 +14,9 @@
 ### Instalando la aplicación 
 Para tenemos 3  opciones:
 1. Mediante la descarga y descompresión del archivo Zip  [Enlace a Zip ](https://codeload.github.com/amableortega/Bernstein/zip/master)
+
 2. Mediante Subversion atraves de la url de GitHub [Enlace a Subversion ](https://github.com/amableortega/Ber stein)
+
 3. Clonando el proyecto por medio de HTTPS [Enlace mediante HTTPS](https://github.com/amableortega/Bernstein.git)
 
 En esta Guía se utilizara la primera opción en donde ya descargado el proyecto debemos : 
@@ -38,6 +40,22 @@ En esta Guía se utilizara la primera opción en donde ya descargado el proyecto
 
 5.Luego seleccionar el proyecto a importar, le dan clic en el botón Finalizar
 
+
+6. Para llevar acabo la ejecucion de la aplicacion se debera dar clic en el boton ejecutar de eclipse
+
+7.Luego de esto se mostrar la interfaz grafica desarrollada para el proyecto el cual permite buscar el archivo de dependencias.
+
+**Nota:** El archivo debe contener el formato siguiente para el conjunto de dependencias 
+
+`A>B,C
+C>B
+B>D`
+
+    7.1. Dicho archivo debe contener los lo atibutos separados por comasm en donde el símbolo de > (mayo que),      indica para la primera dependencia que A determina a B y  C 
+    7.2 El Archivo creado debe ser guardado con extensión de archivos (.dep)
+
+
+8.  En el proyecto se ha incluido 
 
 
 
