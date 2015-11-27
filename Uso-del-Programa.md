@@ -64,7 +64,7 @@ En esta Guía se utilizara la primera opción en donde ya descargado el proyecto
 7.  En el proyecto se ha incluido un conjunto de dependencias de ejemplo (fdep.dep) en la carpeta gestión (package).
 
 
-![Archivo de ejemplo](http://s20.postimg.org/xgcmqxr1p/conjunto_de_dependecias.jpg)
+![Archivo de ejemplo]( )
 
 
 8. Luego de esto se mostrar la interfaz gráfica desarrollada para el proyecto el cual permite buscar el archivo de dependencias.
